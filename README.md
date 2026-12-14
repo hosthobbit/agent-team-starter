@@ -12,6 +12,8 @@
 
 </div>
 
+<p align="center"><img src="docs/how-it-works.png" alt="How Agent Team Starter works: planning, research, challenge, verdict, build" width="900"></p>
+
 ---
 
 ## ✨ What you get
